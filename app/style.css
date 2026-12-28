@@ -113,3 +113,5 @@ dialog .row.between:first-child{margin-bottom:0}
 .glasswrap .chips{margin-top:12px}details>.row{margin-top:12px}
 .tile label{display:block}.tile label+label{margin-top:14px}.tile label>input:not([type=checkbox]):not([type=color]),.tile label>select,.tile label>textarea{display:block;margin-top:6px}
 .enter>*+*{margin-top:14px}.story>*:last-child{unicode-bidi:plaintext;direction:ltr}
+
+.credit{display:grid;gap:4px;justify-items:center;text-align:center;margin:32px auto 8px;padding:20px 16px;border-top:1px dashed var(--soft);color:var(--mut)}.credit b{font-family:var(--fd);color:var(--ink)}.credit a{color:var(--deep);user-select:all}
