@@ -1,0 +1,17 @@
+.auth{display:flex;flex-direction:column;gap:14px;text-align:center}.auth p{margin:0}.auth form{display:flex;flex-direction:column;gap:12px;text-align:start}.auth label{margin:0}.auth input{margin-top:6px;display:block;text-align:left}
+.auth .seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--soft);border-radius:999px;padding:4px}.auth .seg button{border:0;background:none;font-weight:600}.auth .seg button.on{background:var(--sheet);box-shadow:0 4px 12px -6px rgba(60,20,90,.5);color:var(--ink)}
+.auth .warn{margin:0;text-align:start}.auth .wide-btn{width:100%;margin-top:4px;min-height:50px}.auth .wide-btn:disabled{opacity:.6}
+.auth .links{display:flex;flex-direction:column;align-items:center}.auth .links button{border:0;background:none;text-decoration:underline;color:var(--mut);font-size:14px}.auth a{color:var(--mut)}
+/* spacing */
+dialog{padding:24px 20px calc(24px + env(safe-area-inset-bottom,0px))}
+dialog>*+*,dialog>form>*+*{margin-top:16px}
+dialog>form>label{margin-bottom:0}dialog>form>*+label{margin-top:14px}dialog label input,dialog label select,dialog label textarea{display:block;margin-top:6px}
+dialog .cards,dialog .more,dialog .chips,dialog .moods{gap:12px}
+dialog>button.go{display:block;width:100%;min-height:50px}
+dialog>.row:last-child{gap:12px;margin-top:20px}dialog>.row:last-child>button{flex:1;min-height:48px}
+dialog .row.between:first-child{margin-bottom:0}
+.tile>*+*{margin-top:12px}.tile>h3{margin-bottom:12px}.tile>h3+*{margin-top:0}
+.chips,.row{gap:10px}.chips+.chips,.row+.chips,.chips+.row{margin-top:10px}
+.glasswrap .chips{margin-top:12px}details>.row{margin-top:12px}
+.tile label{display:block}.tile label+label{margin-top:14px}.tile label>input:not([type=checkbox]):not([type=color]),.tile label>select,.tile label>textarea{display:block;margin-top:6px}
+.enter>*+*{margin-top:14px}.story>*:last-child{unicode-bidi:plaintext;direction:ltr}
